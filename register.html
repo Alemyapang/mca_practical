@@ -1,0 +1,92 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <title>Registration</title>
+    </head>
+    <style>
+        .form-group-row input, select, button{
+            margin: 5px;
+            margin-top: 15px;
+        }
+        h1{
+            text-align: center;
+        }
+        #bank-d{
+            margin-top: 220px;
+        }
+
+    </style>
+    <body>
+        
+        <div class="container">
+            <div class="row">
+                <div class="col-mid-12">
+                <form>
+                <div class="form-group-row" >
+                <h1>Registration</h1>
+                <div class="col-sm-4 col-md-6 col-lg-4">
+                    <input type="text" placeholder="Enter Your Name" class="form-control" name="full_name"  />
+                </div>
+
+                <div class="col-sm-4 col-md-6 col-lg-4">
+                    <input type="text" placeholder="Enter Your Father Name" class="form-control" name="father_name" />
+                </div>
+               
+                <div class="col-sm-4 col-md-6 col-lg-4">
+                    <input type="text" placeholder="Aadhaar number" class="form-control" name="aadhaar_number" />
+                </div>
+               
+                    <div class="col-sm-4 col-md-6 col-lg-4">           
+                    <input type="email" placeholder="Enter Your Email" class="form-control" name="email" />
+                </div>
+                    <div class="col-sm-4 col-md-6 col-lg-4">         
+                    <input type="password" placeholder="Enter Your password" class="form-control" name="password" maxlength="10" />
+                </div>
+
+                <div class="col-sm-4 col-md-6 col-lg-4">         
+                    <select class="form-control">
+                        <option>Select qualification</option>
+                        <option value="10th">10th</option>
+                        <option value="11th">11th</option>
+                        <option value="12th">12th</option>
+                        <option value="Gradute">Graduate</option>
+                        <option value="Master">Master</option>
+
+                    </select>
+                </div>
+                 <div class="col-sm-4 col-md-6 col-lg-4">
+                    <select class="form-control">
+                        <option value="">Select your gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                    </div>
+                <div class="col-sm-4 col-md-6 col-lg-4">
+                    <input type="date" name="date_of_birth" class="form-control" id="">
+                </div>
+ 
+                <h1 id="bank-d">Bank Details</h1>
+
+                <div class="col-sm-4 col-md-6 col-lg-4">         
+                    <input type="bank_name" placeholder="Bank Name" class="form-control" name="bank_name" />
+                </div>
+                <div class="col-sm-4 col-md-6 col-lg-4">         
+                    <input type="text" placeholder="Enter Holder Name" class="form-control" name="holder_name"  />
+                </div>
+                <div class="col-sm-4 col-md-6 col-lg-4">         
+                    <input type="text" placeholder="Enter Account Number" class="form-control" name="account_number"  />
+                </div>
+                <div class="col-sm-4 col-md-6 col-lg-4">         
+                    <input type="text" placeholder="Enter IFSC CODE" class="form-control" name="ifsc_code"/>
+                </div>
+
+                <div class="col-sm-4 col-md-6 col-lg-4">         
+                    <button type="button" class="form-control">Submit</button>
+                </div>
+
+                </form>
+                </div>
+                </div>
+            </div>       
+    </body>
+</html>
